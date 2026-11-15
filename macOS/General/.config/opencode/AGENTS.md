@@ -213,6 +213,8 @@ and you've stated clearly what was verified and what (if anything) is still unve
 ## Atlassian (Jira/Confluence) lookups
 
 - Never guess a cloudId or pass a hostname to the Atlassian MCP tools: call getAccessibleAtlassianResources once per session on the matching server and reuse the cloudId it returns.
+- Read a Jira ticket with all its fields (`fields: ["*all"]`), never a hand-picked list: custom fields hold acceptance criteria, developer notes and mockup links.
+  Read every non-null field and open the links in them (mockups, Confluence pages) before planning.
 
 ## Dependencies
 

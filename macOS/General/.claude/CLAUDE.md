@@ -110,6 +110,7 @@ Doing a task directly is only OK when it's so small that spawning an agent would
 - What I report from a device — a screenshot, what the hardware actually did — outranks reasoning from specs or docs. If you think the spec contradicts my fix, say so in one sentence and build my version anyway, or build both and let the device decide; never spend more than one round defending a prediction against a screenshot. Change one variable per device round, so the result says which one mattered.
 - Before starting a dev server (Vite, Flutter, or anything else), check whether one is already running for the project — its port, `lsof -nP -iTCP -sTCP:LISTEN`, the process list — and use that one. If it doesn't answer, say so and ask rather than starting a second.
 - Text for Jira or Confluence is Markdown with no line breaks within a paragraph. When it fits in the terminal window, put it in the chat; when it is longer, write it to a `.md` file and give me the path — copying from the terminal garbles content taller than the window, so I paste those via TextEdit.
+- Read a Jira ticket with all its fields (`fields: ["*all"]`), never a hand-picked list: custom fields hold acceptance criteria, developer notes and mockup links. Read every non-null field and open the links in them (mockups, Confluence pages) before planning.
 
 # Keeping docs in sync
 
