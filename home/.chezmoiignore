@@ -22,6 +22,14 @@
 .gnupg/gpg-agent.conf
 {{ end }}
 
+{{ if or (ne .chezmoi.os "darwin") .ephemeral }}
+.config/homebrew
+{{ end }}
+
+{{ if or (ne .person "manuele") .ephemeral }}
+.config/mise
+{{ end }}
+
 {{ if ne .person "manuele" }}
 .config/zsh/functions/questtime
 {{ end }}
