@@ -12,6 +12,10 @@
 	# Homebrew's gpg; GPG Suite installs a second one in /usr/local/bin.
 	program = {{ .homebrewPrefix }}/bin/gpg
 {{-   end }}
+{{- else if eq .person "robine" }}
+[user]
+	name = Rubynnn
+	email = github@robines.space
 {{- end }}
 {{- if and (eq .chezmoi.os "darwin") (stat "/Applications/Beyond Compare.app") }}
 [diff]
